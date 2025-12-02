@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Azure Cloud App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Welcome to the Cloud!</h1>
+            <p>This application is hosted on Microsoft Azure.</p>
+            <button onclick="trackUser()">Click to Explore</button>
+            <p id="status">Monitoring active...</p>
+        </div>
+    </div>
+
+    <script>
+        function trackUser() {
+            document.getElementById('status').innerText = "Access logged!";
+            alert("Welcome! Your visit is being tracked via Azure Insights.");
+        }
+    </script>
+</body>
+</html>
